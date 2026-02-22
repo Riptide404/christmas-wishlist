@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<!-- saved from url=(0054)file:///D:/Reciepts/CapitalOne/christmas-wishlist.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎄 My Christmas Wishlist</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+            color: #555;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        input[type="url"],
+        input[type="file"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 100%;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-danger {
+            background: #e74c3c;
+            color: white;
+            padding: 8px 16px;
+            font-size: 0.9em;
+        }
+
+        .btn-danger:hover {
+            background: #c0392b;
+        }
+
+        .controls {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .controls select {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .wishlist-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .wishlist-item {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .wishlist-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .item-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background: #f5f5f5;
+        }
+
+        .item-content {
+            padding: 15px;
+        }
+
+        .item-title {
+            font-size: 1.2em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .item-price {
+            font-size: 1.5em;
+            color: #27ae60;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .item-details {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 8px;
+            margin-bottom: 10px;
+            font-size: 0.9em;
+        }
+
+        .detail-label {
+            font-weight: 600;
+            color: #666;
+        }
+
+        .detail-value {
+            color: #333;
+        }
+
+        .item-notes {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .item-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .item-actions a {
+            flex: 1;
+            text-align: center;
+            padding: 10px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .item-actions a:hover {
+            background: #2980b9;
+        }
+
+        .color-badge {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            border: 2px solid #ddd;
+            vertical-align: middle;
+            margin-left: 5px;
+        }
+
+        .priority-high {
+            border-left: 4px solid #e74c3c;
+        }
+
+        .priority-medium {
+            border-left: 4px solid #f39c12;
+        }
+
+        .priority-low {
+            border-left: 4px solid #95a5a6;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .empty-state h2 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .image-preview {
+            margin-top: 10px;
+            max-width: 100%;
+            max-height: 200px;
+            border-radius: 8px;
+            display: none;
+        }
+
+        .image-preview.show {
+            display: block;
+        }
+
+        .stats {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            flex: 1;
+            min-width: 150px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .stat-value {
+            font-size: 2em;
+            font-weight: 700;
+            color: #667eea;
+        }
+
+        .stat-label {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎄 My Christmas Wishlist</h1>
+            <p class="subtitle">Keep track of everything you're wishing for this holiday season</p>
+        </header>
+
+        <div class="card">
+            <h2 style="margin-bottom: 20px;">Add New Item</h2>
+            <form id="wishlistForm">
+                <div class="form-group">
+                    <label for="itemName">Item Name *</label>
+                    <input type="text" id="itemName" required="" placeholder="e.g., Wireless Headphones">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="itemPrice">Price ($)</label>
+                        <input type="number" id="itemPrice" step="0.01" min="0" placeholder="0.00">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="itemCategory">Category</label>
+                        <select id="itemCategory">
+                            <option value="Electronics">Electronics</option>
+                            <option value="Clothing">Clothing</option>
+                            <option value="Books">Books</option>
+                            <option value="Toys">Toys</option>
+                            <option value="Home">Home &amp; Garden</option>
+                            <option value="Sports">Sports &amp; Outdoors</option>
+                            <option value="Beauty">Beauty &amp; Health</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="itemColor">Color</label>
+                        <input type="text" id="itemColor" placeholder="e.g., Black, Red">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="itemPriority">Priority</label>
+                        <select id="itemPriority">
+                            <option value="high">High Priority</option>
+                            <option value="medium" selected="">Medium Priority</option>
+                            <option value="low">Low Priority</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemUrl">Product Link (URL)</label>
+                    <input type="url" id="itemUrl" placeholder="https://example.com/product">
+                </div>
+
+                <div class="form-group">
+                    <label for="itemImage">Upload Image (or paste URL below)</label>
+                    <input type="file" id="itemImage" accept="image/*">
+                </div>
+
+                <div class="form-group">
+                    <label for="itemImageUrl">Or Image URL</label>
+                    <input type="url" id="itemImageUrl" placeholder="https://example.com/image.jpg">
+                    <img id="imagePreview" class="image-preview" alt="Preview">
+                </div>
+
+                <div class="form-group">
+                    <label for="itemNotes">Notes</label>
+                    <textarea id="itemNotes" placeholder="Any additional details or preferences..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">🎁 Add to Wishlist</button>
+            </form>
+        </div>
+
+        <div class="stats" id="stats">
+                    <div class="stat-card">
+                        <div class="stat-value">0</div>
+                        <div class="stat-label">Total Items</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">$0.00</div>
+                        <div class="stat-label">Total Value</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">0</div>
+                        <div class="stat-label">High Priority</div>
+                    </div>
+                </div>
+
+        <div class="card">
+            <h2 style="margin-bottom: 15px;">📤 Share Your Wishlist</h2>
+            <p style="color: #666; margin-bottom: 15px;">Share your wishlist with anyone! They can view, edit, and add items, then share back their updated version.</p>
+            <div style="display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap;">
+                <button class="btn btn-primary" id="exportJson" style="flex: 1; min-width: 150px;">
+                    💾 Export to File
+                </button>
+                <button class="btn btn-primary" id="exportCsv" style="flex: 1; min-width: 150px;">
+                    📊 Export to CSV
+                </button>
+                <button class="btn btn-primary" id="shareLink" style="flex: 1; min-width: 150px;">
+                    🔗 Copy Share Link
+                </button>
+                <button class="btn btn-primary" id="generateQR" style="flex: 1; min-width: 150px;">
+                    📱 Generate QR Code
+                </button>
+                <button class="btn btn-primary" id="importBtn" style="flex: 1; min-width: 150px;">
+                    📥 Import Wishlist
+                </button>
+            </div>
+            <input type="file" id="importFile" accept=".json" style="display: none;">
+            <div id="qrCodeContainer" style="display: none; text-align: center; padding: 20px; background: #f8f9fa; border-radius: 8px; margin-bottom: 20px;">
+                <h3 style="margin-bottom: 10px;">📱 Scan to View Wishlist</h3>
+                <canvas id="qrCode" style="margin: 0 auto; display: block;"></canvas>
+                <p style="margin-top: 10px; color: #666; font-size: 0.9em;">Anyone can scan this code to see your wishlist!</p>
+            </div>
+            <div id="shareMessage" style="display: none; padding: 10px; background: #27ae60; color: white; border-radius: 8px; margin-bottom: 20px; text-align: center;"></div>
+        </div>
+
+        <div class="card">
+            <div class="controls">
+                <div style="flex: 1;">
+                    <label for="sortBy" style="margin-bottom: 5px;">Sort By:</label>
+                    <select id="sortBy">
+                        <option value="dateDesc">Newest First</option>
+                        <option value="dateAsc">Oldest First</option>
+                        <option value="priceAsc">Price: Low to High</option>
+                        <option value="priceDesc">Price: High to Low</option>
+                        <option value="priorityDesc">Priority: High to Low</option>
+                        <option value="name">Name: A to Z</option>
+                        <option value="category">Category</option>
+                        <option value="color">Color</option>
+                    </select>
+                </div>
+                <div style="flex: 1;">
+                    <label for="filterCategory" style="margin-bottom: 5px;">Filter Category:</label>
+                    <select id="filterCategory">
+                        <option value="all">All Categories</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Clothing">Clothing</option>
+                        <option value="Books">Books</option>
+                        <option value="Toys">Toys</option>
+                        <option value="Home">Home &amp; Garden</option>
+                        <option value="Sports">Sports &amp; Outdoors</option>
+                        <option value="Beauty">Beauty &amp; Health</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="wishlistContainer">
+                        <div class="empty-state">
+                            <h2>🎅 Your wishlist is empty!</h2>
+                            <p>Start adding items you'd love to receive this Christmas</p>
+                        </div>
+                    </div>
+        </div>
+
+        
+    </div>
+
+    <script>
+        class WishlistApp {
+            constructor() {
+                this.items = this.loadItems();
+                this.init();
+            }
+
+            init() {
+                document.getElementById('wishlistForm').addEventListener('submit', (e) => this.addItem(e));
+                document.getElementById('sortBy').addEventListener('change', () => this.renderItems());
+                document.getElementById('filterCategory').addEventListener('change', () => this.renderItems());
+                document.getElementById('itemImage').addEventListener('change', (e) => this.handleImageUpload(e));
+                document.getElementById('itemImageUrl').addEventListener('input', (e) => this.previewImageUrl(e));
+                
+                // Sharing functionality
+                document.getElementById('exportJson').addEventListener('click', () => this.exportToJson());
+                document.getElementById('exportCsv').addEventListener('click', () => this.exportToCsv());
+                document.getElementById('shareLink').addEventListener('click', () => this.generateShareLink());
+                document.getElementById('generateQR').addEventListener('click', () => this.generateQRCode());
+                document.getElementById('importBtn').addEventListener('click', () => {
+                    document.getElementById('importFile').click();
+                });
+                document.getElementById('importFile').addEventListener('change', (e) => this.importFromJson(e));
+                
+                // Check if URL contains shared data
+                this.loadFromUrl();
+                
+                this.renderItems();
+                this.updateStats();
+            }
+
+            loadFromUrl() {
+                const urlParams = new URLSearchParams(window.location.search);
+                const sharedData = urlParams.get('wishlist');
+                
+                if (sharedData) {
+                    try {
+                        const decompressed = this.decompressData(sharedData);
+                        const importedItems = JSON.parse(decompressed);
+                        
+                        // Check if user has existing items
+                        if (this.items.length > 0) {
+                            const choice = confirm(
+                                `This link contains ${importedItems.length} wishlist item(s).\n\n` +
+                                `You currently have ${this.items.length} item(s) in your wishlist.\n\n` +
+                                `Click OK to MERGE both lists together\n` +
+                                `Click Cancel to REPLACE your list with the shared one`
+                            );
+                            
+                            if (choice) {
+                                // Merge - avoid duplicates by checking IDs
+                                const existingIds = new Set(this.items.map(item => item.id));
+                                const newItems = importedItems.filter(item => !existingIds.has(item.id));
+                                this.items = [...this.items, ...newItems];
+                                this.showMessage(`✅ Merged ${newItems.length} new items into your wishlist!`);
+                            } else {
+                                // Replace
+                                this.items = importedItems;
+                                this.showMessage(`✅ Loaded ${importedItems.length} items from shared link!`);
+                            }
+                        } else {
+                            // No existing items, just load
+                            this.items = importedItems;
+                            this.showMessage(`✅ Loaded ${importedItems.length} items from shared link!`);
+                        }
+                        
+                        this.saveItems();
+                        this.renderItems();
+                        this.updateStats();
+                        
+                        // Clean URL without reloading
+                        window.history.replaceState({}, document.title, window.location.pathname);
+                    } catch (error) {
+                        console.error('Error loading shared wishlist:', error);
+                        alert('Error loading shared wishlist. The link may be corrupted or too large.');
+                    }
+                }
+            }
+
+            exportToJson() {
+                if (this.items.length === 0) {
+                    alert('Your wishlist is empty! Add some items first.');
+                    return;
+                }
+
+                const dataStr = JSON.stringify(this.items, null, 2);
+                const blob = new Blob([dataStr], { type: 'application/json' });
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = `christmas-wishlist-${new Date().toISOString().split('T')[0]}.json`;
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                URL.revokeObjectURL(url);
+                
+                this.showMessage('✅ Wishlist exported! Share the file with friends and family.');
+            }
+
+            exportToCsv() {
+                if (this.items.length === 0) {
+                    alert('Your wishlist is empty! Add some items first.');
+                    return;
+                }
+
+                // Create CSV header
+                const headers = ['Item Name', 'Price', 'Category', 'Color', 'Priority', 'Product Link', 'Image URL', 'Notes'];
+                
+                // Create CSV rows
+                const rows = this.items.map(item => [
+                    this.escapeCsv(item.name),
+                    item.price || '',
+                    this.escapeCsv(item.category),
+                    this.escapeCsv(item.color),
+                    item.priority,
+                    this.escapeCsv(item.url),
+                    this.escapeCsv(item.imageUrl),
+                    this.escapeCsv(item.notes)
+                ]);
+
+                // Combine into CSV string
+                const csvContent = [
+                    headers.join(','),
+                    ...rows.map(row => row.join(','))
+                ].join('\n');
+
+                // Download
+                const blob = new Blob([csvContent], { type: 'text/csv' });
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = `christmas-wishlist-${new Date().toISOString().split('T')[0]}.csv`;
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                URL.revokeObjectURL(url);
+                
+                this.showMessage('✅ CSV exported! You can now import this into Google Sheets.');
+            }
+
+            escapeCsv(value) {
+                if (!value) return '';
+                const str = String(value);
+                if (str.includes(',') || str.includes('"') || str.includes('\n')) {
+                    return `"${str.replace(/"/g, '""')}"`;
+                }
+                return str;
+            }
+
+            generateShareLink() {
+                if (this.items.length === 0) {
+                    alert('Your wishlist is empty! Add some items first.');
+                    return;
+                }
+
+                try {
+                    // Create a lightweight version for sharing
+                    const shareData = this.items.map(item => ({
+                        id: item.id,
+                        name: item.name,
+                        price: item.price,
+                        category: item.category,
+                        color: item.color,
+                        priority: item.priority,
+                        url: item.url,
+                        imageUrl: item.imageUrl,
+                        notes: item.notes,
+                        dateAdded: item.dateAdded
+                    }));
+                    
+                    const compressed = this.compressData(JSON.stringify(shareData));
+                    const baseUrl = window.location.href.split('?')[0];
+                    const shareUrl = `${baseUrl}?wishlist=${compressed}`;
+                    
+                    // Check if URL is too long (most browsers support ~2000 chars)
+                    if (shareUrl.length > 2000) {
+                        const useFallback = confirm(
+                            `Your wishlist is quite large (${this.items.length} items).\n\n` +
+                            `The share link might be too long for some browsers.\n\n` +
+                            `Click OK to export as a file instead\n` +
+                            `Click Cancel to try generating the link anyway`
+                        );
+                        
+                        if (useFallback) {
+                            this.exportToJson();
+                            return;
+                        }
+                    }
+                    
+                    // Copy to clipboard
+                    navigator.clipboard.writeText(shareUrl).then(() => {
+                        this.showMessage(
+                            `✅ Share link copied! (${shareUrl.length} characters)\n` +
+                            `Send it to anyone - they'll see your entire wishlist when they click it!`
+                        );
+                    }).catch(() => {
+                        // Fallback for older browsers
+                        prompt('Copy this link to share your wishlist:', shareUrl);
+                    });
+                } catch (error) {
+                    console.error('Error generating share link:', error);
+                    alert('Error generating share link. Try exporting as a file instead.');
+                }
+            }
+
+            generateQRCode() {
+                if (this.items.length === 0) {
+                    alert('Your wishlist is empty! Add some items first.');
+                    return;
+                }
+
+                try {
+                    const shareData = this.items.map(item => ({
+                        id: item.id,
+                        name: item.name,
+                        price: item.price,
+                        category: item.category,
+                        color: item.color,
+                        priority: item.priority,
+                        url: item.url,
+                        imageUrl: item.imageUrl,
+                        notes: item.notes,
+                        dateAdded: item.dateAdded
+                    }));
+                    
+                    const compressed = this.compressData(JSON.stringify(shareData));
+                    const baseUrl = window.location.href.split('?')[0];
+                    const shareUrl = `${baseUrl}?wishlist=${compressed}`;
+
+                    if (shareUrl.length > 2953) {
+                        alert('Your wishlist is too large for a QR code. Try exporting as a file or using the share link instead.');
+                        return;
+                    }
+
+                    // Generate QR code using a simple algorithm
+                    const canvas = document.getElementById('qrCode');
+                    const container = document.getElementById('qrCodeContainer');
+                    
+                    this.drawQRCode(canvas, shareUrl);
+                    container.style.display = 'block';
+                    container.scrollIntoView({ behavior: 'smooth' });
+                    
+                    this.showMessage('✅ QR code generated! Anyone can scan it to view your wishlist.');
+                } catch (error) {
+                    console.error('Error generating QR code:', error);
+                    alert('Error generating QR code. Your wishlist may be too large.');
+                }
+            }
+
+            drawQRCode(canvas, text) {
+                // Simple QR code generation using a library-free approach
+                // For production, you'd want to use a proper QR library
+                // This creates a data URL-based approach
+                
+                const qrSize = 256;
+                const ctx = canvas.getContext('2d');
+                canvas.width = qrSize;
+                canvas.height = qrSize;
+                
+                // Use Google Charts API as a fallback for QR generation
+                const qrUrl = `https://chart.googleapis.com/chart?cht=qr&chs=${qrSize}x${qrSize}&chl=${encodeURIComponent(text)}`;
+                
+                const img = new Image();
+                img.crossOrigin = 'anonymous';
+                img.onload = () => {
+                    ctx.drawImage(img, 0, 0, qrSize, qrSize);
+                };
+                img.onerror = () => {
+                    // Fallback: draw a placeholder
+                    ctx.fillStyle = '#667eea';
+                    ctx.fillRect(0, 0, qrSize, qrSize);
+                    ctx.fillStyle = 'white';
+                    ctx.font = '16px Arial';
+                    ctx.textAlign = 'center';
+                    ctx.fillText('QR Code', qrSize / 2, qrSize / 2 - 20);
+                    ctx.fillText('Generation', qrSize / 2, qrSize / 2);
+                    ctx.fillText('Error', qrSize / 2, qrSize / 2 + 20);
+                };
+                img.src = qrUrl;
+            }
+
+            compressData(str) {
+                // Simple base64 encoding (for URL safety)
+                return btoa(encodeURIComponent(str));
+            }
+
+            decompressData(str) {
+                return decodeURIComponent(atob(str));
+            }
+
+            importFromJson(e) {
+                const file = e.target.files[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    try {
+                        const importedItems = JSON.parse(event.target.result);
+                        
+                        if (!Array.isArray(importedItems)) {
+                            alert('Invalid wishlist file format.');
+                            return;
+                        }
+
+                        const action = confirm(
+                            `Found ${importedItems.length} items in the file.\n\n` +
+                            `Click OK to ADD these items to your current wishlist (${this.items.length} items)\n` +
+                            `Click Cancel to REPLACE your current wishlist with the imported items`
+                        );
+
+                        if (action) {
+                            // Add to existing
+                            this.items = [...this.items, ...importedItems];
+                        } else {
+                            // Replace
+                            this.items = importedItems;
+                        }
+
+                        this.saveItems();
+                        this.renderItems();
+                        this.updateStats();
+                        this.showMessage('✅ Wishlist imported successfully!');
+                    } catch (error) {
+                        alert('Error reading file. Make sure it\'s a valid wishlist JSON file.');
+                    }
+                };
+                reader.readAsText(file);
+                
+                // Reset file input
+                e.target.value = '';
+            }
+
+            showMessage(message) {
+                const messageEl = document.getElementById('shareMessage');
+                messageEl.textContent = message;
+                messageEl.style.display = 'block';
+                setTimeout(() => {
+                    messageEl.style.display = 'none';
+                }, 5000);
+            }
+
+            handleImageUpload(e) {
+                const file = e.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = (event) => {
+                        const preview = document.getElementById('imagePreview');
+                        preview.src = event.target.result;
+                        preview.classList.add('show');
+                    };
+                    reader.readAsDataURL(file);
+                }
+            }
+
+            previewImageUrl(e) {
+                const url = e.target.value;
+                const preview = document.getElementById('imagePreview');
+                if (url) {
+                    preview.src = url;
+                    preview.classList.add('show');
+                } else {
+                    preview.classList.remove('show');
+                }
+            }
+
+            addItem(e) {
+                e.preventDefault();
+
+                const imageFile = document.getElementById('itemImage').files[0];
+                const imageUrl = document.getElementById('itemImageUrl').value;
+
+                const processImage = () => {
+                    const itemData = {
+                        name: document.getElementById('itemName').value,
+                        price: parseFloat(document.getElementById('itemPrice').value) || 0,
+                        category: document.getElementById('itemCategory').value,
+                        color: document.getElementById('itemColor').value,
+                        priority: document.getElementById('itemPriority').value,
+                        url: document.getElementById('itemUrl').value,
+                        imageUrl: this.currentImageData || imageUrl || 'https://via.placeholder.com/300x200?text=No+Image',
+                        notes: document.getElementById('itemNotes').value,
+                    };
+
+                    if (this.editingItemId) {
+                        // Update existing item
+                        const index = this.items.findIndex(item => item.id === this.editingItemId);
+                        if (index !== -1) {
+                            this.items[index] = {
+                                ...this.items[index],
+                                ...itemData
+                            };
+                        }
+                        this.editingItemId = null;
+                        
+                        // Reset button
+                        const submitBtn = document.querySelector('#wishlistForm button[type="submit"]');
+                        submitBtn.textContent = '🎁 Add to Wishlist';
+                        submitBtn.style.background = 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)';
+                    } else {
+                        // Add new item
+                        const item = {
+                            id: Date.now(),
+                            dateAdded: new Date().toISOString(),
+                            ...itemData
+                        };
+                        this.items.push(item);
+                    }
+
+                    this.saveItems();
+                    this.renderItems();
+                    this.updateStats();
+                    e.target.reset();
+                    document.getElementById('imagePreview').classList.remove('show');
+                    this.currentImageData = null;
+                };
+
+                if (imageFile) {
+                    const reader = new FileReader();
+                    reader.onload = (event) => {
+                        this.currentImageData = event.target.result;
+                        processImage();
+                    };
+                    reader.readAsDataURL(imageFile);
+                } else {
+                    processImage();
+                }
+            }
+
+            deleteItem(id) {
+                if (confirm('Are you sure you want to remove this item from your wishlist?')) {
+                    this.items = this.items.filter(item => item.id !== id);
+                    this.saveItems();
+                    this.renderItems();
+                    this.updateStats();
+                }
+            }
+
+            editItem(id) {
+                const item = this.items.find(i => i.id === id);
+                if (!item) return;
+
+                // Populate form with item data
+                document.getElementById('itemName').value = item.name;
+                document.getElementById('itemPrice').value = item.price || '';
+                document.getElementById('itemCategory').value = item.category;
+                document.getElementById('itemColor').value = item.color || '';
+                document.getElementById('itemPriority').value = item.priority;
+                document.getElementById('itemUrl').value = item.url || '';
+                document.getElementById('itemImageUrl').value = item.imageUrl || '';
+                document.getElementById('itemNotes').value = item.notes || '';
+
+                // Show image preview if available
+                if (item.imageUrl) {
+                    const preview = document.getElementById('imagePreview');
+                    preview.src = item.imageUrl;
+                    preview.classList.add('show');
+                }
+
+                // Store the ID being edited
+                this.editingItemId = id;
+
+                // Change button text
+                const submitBtn = document.querySelector('#wishlistForm button[type="submit"]');
+                submitBtn.textContent = '💾 Update Item';
+                submitBtn.style.background = 'linear-gradient(135deg, #27ae60 0%, #229954 100%)';
+
+                // Scroll to form
+                document.getElementById('wishlistForm').scrollIntoView({ behavior: 'smooth' });
+            }
+
+            sortItems(items) {
+                const sortBy = document.getElementById('sortBy').value;
+                const sorted = [...items];
+
+                switch(sortBy) {
+                    case 'priceAsc':
+                        return sorted.sort((a, b) => a.price - b.price);
+                    case 'priceDesc':
+                        return sorted.sort((a, b) => b.price - a.price);
+                    case 'priorityDesc':
+                        const priorityOrder = { high: 3, medium: 2, low: 1 };
+                        return sorted.sort((a, b) => priorityOrder[b.priority] - priorityOrder[a.priority]);
+                    case 'name':
+                        return sorted.sort((a, b) => a.name.localeCompare(b.name));
+                    case 'category':
+                        return sorted.sort((a, b) => a.category.localeCompare(b.category));
+                    case 'color':
+                        return sorted.sort((a, b) => (a.color || '').localeCompare(b.color || ''));
+                    case 'dateAsc':
+                        return sorted.sort((a, b) => new Date(a.dateAdded) - new Date(b.dateAdded));
+                    case 'dateDesc':
+                    default:
+                        return sorted.sort((a, b) => new Date(b.dateAdded) - new Date(a.dateAdded));
+                }
+            }
+
+            filterItems(items) {
+                const filterCategory = document.getElementById('filterCategory').value;
+                if (filterCategory === 'all') {
+                    return items;
+                }
+                return items.filter(item => item.category === filterCategory);
+            }
+
+            renderItems() {
+                const container = document.getElementById('wishlistContainer');
+                let items = this.filterItems(this.items);
+                items = this.sortItems(items);
+
+                if (items.length === 0) {
+                    container.innerHTML = `
+                        <div class="empty-state">
+                            <h2>🎅 Your wishlist is empty!</h2>
+                            <p>Start adding items you'd love to receive this Christmas</p>
+                        </div>
+                    `;
+                    return;
+                }
+
+                container.innerHTML = `
+                    <div class="wishlist-grid">
+                        ${items.map(item => this.renderItem(item)).join('')}
+                    </div>
+                `;
+
+                // Add delete event listeners
+                items.forEach(item => {
+                    const deleteBtn = document.getElementById(`delete-${item.id}`);
+                    if (deleteBtn) {
+                        deleteBtn.addEventListener('click', () => this.deleteItem(item.id));
+                    }
+                    const editBtn = document.getElementById(`edit-${item.id}`);
+                    if (editBtn) {
+                        editBtn.addEventListener('click', () => this.editItem(item.id));
+                    }
+                });
+            }
+
+            renderItem(item) {
+                const colorBadge = item.color ? 
+                    `<span class="color-badge" style="background-color: ${item.color.toLowerCase()};" title="${item.color}"></span>` : '';
+
+                return `
+                    <div class="wishlist-item priority-${item.priority}">
+                        <img src="${item.imageUrl}" alt="${item.name}" class="item-image" onerror="this.src='https://via.placeholder.com/300x200?text=Image+Not+Found'">
+                        <div class="item-content">
+                            <div class="item-title">${item.name}</div>
+                            ${item.price > 0 ? `<div class="item-price">$${item.price.toFixed(2)}</div>` : ''}
+                            <div class="item-details">
+                                <span class="detail-label">Category:</span>
+                                <span class="detail-value">${item.category}</span>
+                                ${item.color ? `
+                                    <span class="detail-label">Color:</span>
+                                    <span class="detail-value">${item.color} ${colorBadge}</span>
+                                ` : ''}
+                                <span class="detail-label">Priority:</span>
+                                <span class="detail-value">${item.priority.charAt(0).toUpperCase() + item.priority.slice(1)}</span>
+                            </div>
+                            ${item.notes ? `<div class="item-notes">${item.notes}</div>` : ''}
+                            <div class="item-actions">
+                                ${item.url ? `<a href="${item.url}" target="_blank" style="flex: 1;">View Product</a>` : ''}
+                                <button class="btn btn-primary" id="edit-${item.id}" style="flex: 1; background: #3498db;">Edit</button>
+                                <button class="btn btn-danger" id="delete-${item.id}" style="flex: 0.5;">Delete</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            updateStats() {
+                const totalItems = this.items.length;
+                const totalValue = this.items.reduce((sum, item) => sum + item.price, 0);
+                const highPriority = this.items.filter(item => item.priority === 'high').length;
+
+                document.getElementById('stats').innerHTML = `
+                    <div class="stat-card">
+                        <div class="stat-value">${totalItems}</div>
+                        <div class="stat-label">Total Items</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">$${totalValue.toFixed(2)}</div>
+                        <div class="stat-label">Total Value</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">${highPriority}</div>
+                        <div class="stat-label">High Priority</div>
+                    </div>
+                `;
+            }
+
+            saveItems() {
+                localStorage.setItem('christmasWishlist', JSON.stringify(this.items));
+            }
+
+            loadItems() {
+                const saved = localStorage.getItem('christmasWishlist');
+                return saved ? JSON.parse(saved) : [];
+            }
+        }
+
+        // Initialize the app
+        new WishlistApp();
+    </script>
+
+
+</body></html>
